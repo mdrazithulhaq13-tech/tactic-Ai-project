@@ -72,8 +72,8 @@ scikit-learn
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/tactic-ai.git
-cd tactic-ai
+git clone https://github.com/mdrazithulhaq13-tech/tactic-Ai-project.git
+cd tactic-Ai-project
 ```
 
 ### 2. Set Up a Virtual Environment (Recommended)
@@ -101,9 +101,11 @@ pip install -r requirements.txt
 Place your football dataset file (e.g., `football_data.csv` or `football_data.json`) inside the `/data` folder:
 
 ```
-tactic-ai/
-├── data/
-│   └── football_data.csv   ← your dataset here
+tactic-Ai-project/
+├── datasets/
+│   └── 11s_datasets.xlsx  
+│   └──  7s_datasets.xlsx   
+│   └──  5s_datasets.xlsx   
 ```
 
 ### 5. Run the Flask Application
@@ -135,40 +137,10 @@ http://127.0.0.1:5000
 
 ## 📸 Screenshots / Demo
 
-> _Add screenshots of your application below_
 
 | Home Page | Chatbot Interface | Tactics Dashboard |
 |-----------|-------------------|-------------------|
 | ![Home](screenshots/home.png) | ![Chatbot](screenshots/chatbot.png) | ![Tactics](screenshots/tactics.png) |
-
-> 📌 Place your screenshots in a `/screenshots` folder in the project root.
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Here's how you can help:
-
-1. **Fork** this repository
-2. **Create** a new branch:
-   ```bash
-   git checkout -b feature/your-feature-name
-   ```
-3. **Make** your changes and commit:
-   ```bash
-   git commit -m "Add: your feature description"
-   ```
-4. **Push** to your branch:
-   ```bash
-   git push origin feature/your-feature-name
-   ```
-5. **Open** a Pull Request and describe your changes
-
-### Contribution Guidelines
-- Follow clean code practices
-- Keep commits meaningful and descriptive
-- Test your changes before submitting a PR
-- Do not push sensitive data or API keys
 
 ---
 
@@ -197,9 +169,9 @@ tactic-ai/
 
 ## 👨‍💻 Author
 
-**Your Name**
-- GitHub: [@your-username](https://github.com/your-username)
-- Email: your-email@example.com
+**Mohammed Razithul Haq S**
+- GitHub: [@your-username](https://github.com/mdrazithulhaq13-tech)
+- Email: md.razithulhaq13@gmail.com
 
 ---
 
