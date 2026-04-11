@@ -170,8 +170,8 @@ tactic-ai/
 ## 👨‍💻 Author
 
 **Mohammed Razithul Haq S**
-- GitHub: [@your-username](https://github.com/mdrazithulhaq13-tech)
-- Email: md.razithulhaq13@gmail.com
+- GitHub: https://github.com/mdrazithulhaq13-tech
+- Email:  md.razithulhaq13@gmail.com
 
 ---
 
